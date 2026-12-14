@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPU Cloud Price Tracker</title>
+<meta name="description" content="Live GPU rental prices and availability collected from public provider APIs, plus a data-access survey of 182 GPU cloud providers.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>GPU Cloud Price Tracker</h1>
+    <p class="sub">GPU rental prices and availability from public APIs, plus a survey of how to get data from 182 GPU cloud providers.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<nav class="wrap tabs" role="tablist">
+  <button role="tab" data-tab="offers" aria-selected="true">All GPU offers</button>
+  <button role="tab" data-tab="cheapest">Cheapest per GPU</button>
+  <button role="tab" data-tab="providers">All 182 providers</button>
+  <button role="tab" data-tab="about">How this works</button>
+</nav>
+
+<main class="wrap">
+  <section id="tab-offers" class="tab">
+    <div class="filters">
+      <label>GPU <select id="f-gpu"><option value="">All GPUs</option></select></label>
+      <label>Provider <select id="f-prov"><option value="">All providers</option></select></label>
+      <label>Pricing <select id="f-pricing"><option value="">Any</option></select></label>
+      <label>Min GPUs <select id="f-gpus"><option value="">Any</option><option>1</option><option>2</option><option>4</option><option>8</option></select></label>
+      <label>Max $/GPU-hr <input id="f-max" type="number" min="0" step="0.1" placeholder="any"></label>
+      <label>Search <input id="f-q" type="search" placeholder="region, model, SKU…"></label>
+      <label class="check"><input id="f-avail" type="checkbox"> Available now only</label>
+      <button id="dl" class="ghost" title="Download the rows that match the filters">Download CSV</button>
+    </div>
+    <p class="count" id="count"></p>
+    <div class="table-wrap">
+      <table id="offers">
+        <thead><tr>
+          <th data-k="gpu">GPU</th><th data-k="provider">Provider</th><th data-k="gpus" class="num">GPUs</th>
+          <th data-k="vram_gb" class="num">VRAM GB</th><th data-k="price_gpu_hr_usd" class="num">$ / GPU-hr</th>
+          <th data-k="price_hr" class="num">Instance / hr</th><th data-k="pricing">Pricing</th><th data-k="region">Region</th>
+          <th data-k="available">Availability</th><th data-k="reliability" class="num">Reliability</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="pager"><button id="prev" class="ghost">‹ Prev</button><span id="page"></span><button id="next" class="ghost">Next ›</button></div>
+  </section>
+
+  <section id="tab-cheapest" class="tab" hidden>
+    <p class="note">Lowest on-demand price per GPU for each model, across every provider that publishes prices through an API. Click a row to see all its offers.</p>
+    <label class="check"><input id="c-avail" type="checkbox"> Only count offers that are available now</label>
+    <div class="table-wrap">
+      <table id="cheapest">
+        <thead><tr><th>GPU</th><th class="num">Cheapest $/GPU-hr</th><th>Where</th><th class="num">Median $/GPU-hr</th><th class="num">Offers</th><th class="num">Providers</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tab-providers" class="tab" hidden>
+    <p class="note">Every provider from the worldwide list, with the result of testing whether its GPU data can be collected by API or by scraping its website.</p>
+    <div class="filters">
+      <label>How to get data <select id="p-method"><option value="">Any</option></select></label>
+      <label>Type <select id="p-group"><option value="">Any</option></select></label>
+      <label>Search <input id="p-q" type="search" placeholder="provider…"></label>
+    </div>
+    <p class="count" id="p-count"></p>
+    <div class="table-wrap">
+      <table id="providers">
+        <thead><tr><th>Provider</th><th>Type</th><th>How to get data</th><th>Data available</th><th>GPUs seen on site</th><th>Price sample</th><th>Links</th><th>Status now</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tab-about" class="tab prose" hidden>
+    <h2>Where the numbers come from</h2>
+    <p>A Python script (<code>collector/collect.py</code>) calls the public pricing APIs below. None of them needs an API key. A GitHub Action reruns it every day and republishes this site.</p>
+    <div class="table-wrap"><table id="sources"><thead><tr><th>Source</th><th>Status on last run</th><th class="num">Offers</th><th>What it gives</th></tr></thead><tbody></tbody></table></div>
+    <h2>Things to know</h2>
+    <ul>
+      <li><strong>Prices are per GPU per hour</strong> in US dollars. Instance prices are divided by the GPU count. Euro prices (OVHcloud, Scaleway) are converted at the day's ECB rate, and the original euro price is still shown.</li>
+      <li><strong>Vast.ai</strong> returns at most 64 offers per request, so the collector asks for the 64 cheapest offers of each GPU model, once for single-GPU machines and once for multi-GPU machines. Expensive offers for popular models may be missing.</li>
+      <li><strong>Clore.ai</strong> lists prices per day. They are divided by 24 here. "Mixed" means the server has different GPU models in it.</li>
+      <li><strong>Akash</strong> prices are the median of recent bids per model, not a fixed price.</li>
+      <li><strong>Shadeform</strong> resells capacity from many clouds (Lambda, Crusoe, Hyperstack, Massed Compute, Paperspace and others), so those clouds' prices and stock come from Shadeform's public API. Their direct prices can differ slightly.</li>
+      <li><strong>Availability</strong> is only shown when the API reports it: Vast.ai and Clore.ai (free or rented), RunPod (stock level), Akash (free GPUs), Shadeform (per region). Azure, Oracle, OVHcloud, Scaleway, Linode, Vultr and Verda publish prices but not stock, so it shows as "unknown".</li>
+      <li><strong>Not included:</strong> AWS (its price files are hundreds of MB per region), Google Cloud and the other APIs that need a free key, and the providers whose prices are only on their website. The "All 182 providers" tab says how each one could be added.</li>
+      <li><strong>Uptime:</strong> no provider publishes uptime directly except Vast.ai's per-host reliability score, shown in the Reliability column. Clore.ai reports a similar score. 26 providers have public status pages, linked in the providers tab.</li>
+    </ul>
+  </section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+name,group,verdict,home_status,pricing_url,pricing_status,gpus,price_hits,price_sample,embedded_json,robots_ok,status_page,status_now,final_url
+Vast.ai,marketplace,GPU prices in HTML,200,https://vast.ai/products/gpu-cloud,200,A100 H100 H200 RTX3090 RTX4090 RTX5090,2,$0.90/hour 0.90/hour,True,True,,,https://vast.ai
+RunPod,marketplace,GPU prices in HTML,200,https://www.runpod.io/gpu-compare,200,A100 A6000 B200 B300 H100 H200 L4 L40 L40S MI300X RTX3090 RTX4090 RTX5090 RTX6000,12,$0.27/hr $0.74/hr $0.99/hr,False,True,,,https://www.runpod.io
+TensorDock,marketplace,no GPU pricing found,200,https://www.tensordock.com/lightning,200,,0,,False,True,,,https://www.tensordock.com/lightning
+SaladCloud,marketplace,GPU prices in HTML,200,https://salad.com/pricing/,200,RTX3090 RTX4090 RTX5090,3,$0.015 per hour $0.00 per hour $0.015 per GPU-hour,False,True,,,https://salad.com
+Clore.ai,marketplace,no GPU pricing found,200,https://clore.ai,200,,0,,False,True,,,https://clore.ai
+Hivenet,marketplace,GPU prices in HTML,200,https://www.hivenet.com/cpu-instances,200,RTX5090,13,€0.035/hour € 0.035 /hour € 0.035 /hr,False,True,,,https://www.hivenet.com
+QuickPod,marketplace,JavaScript-only page (needs browser),200,https://quickpod.io,200,,0,,False,True,,,https://quickpod.io
+GPU Trader,marketplace,unreachable,ERROR: URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert,,,,,,,,,,https://www.gputrader.io
+Valdi,marketplace,"GPU models listed, no prices found",200,https://valdi.ai/,200,A100 A6000 H100 L40 L40S,0,,False,True,,,https://valdi.ai/
+XGPU Store,marketplace,GPU prices in HTML,200,https://xgpu.store,200,A100 A6000 L40 L40S RTX4090 RTX6000,72,$0.689 /hour $0.741 /hour $0.897 /hour,False,True,,,https://xgpu.store
+Lium,marketplace,GPU prices in HTML,200,https://lium.io/pricing,200,A10 A100 A6000 B200 B300 GB200 GB300 H100 H200 L4 L40 L40S RTX3090 RTX4090 RTX5090 RTX6000 T4 V100,1,$0.05 per GPU-hour,True,True,,,https://lium.io
+Hyperbolic,marketplace,GPU prices in embedded JSON/JS,200,https://www.hyperbolic.ai/,200,B200 H100 H200,0,,True,True,,,https://www.hyperbolic.ai/
+Cudo Compute,marketplace,"GPU models listed, no prices found",200,https://www.cudocompute.com,200,B200 B300 GB200 GB300 H100 H200,0,,False,True,,,https://www.cudocompute.com
+Fluence,marketplace,GPU prices in HTML,200,https://fluence.ai/gpu-cloud,200,A10 A100 H100 H200 L4 L40S,16,$3.29/hr $6.30/hr $7.90/hr,False,True,,,https://fluence.ai/
+Hydra Host,marketplace,GPU prices in HTML,200,https://hydrahost.com/,200,A6000 B200 H200 L40 L40S RTX3090 RTX4090 RTX5090,17,$3.50/hr $2.50/hr $0.40/hr,True,True,,,https://hydrahost.com/
+Akash Network,decentralized,GPU prices in HTML,200,https://akash.network/pricing/gpus/,200,A100 B200 B300 GB300 H100 H200 RTX3090 RTX4090 RTX5090 T4 V100,47,$2.73 /hr $1.67 /hr $2.29 /hr,False,True,,,https://akash.network
+io.net,decentralized,"GPU models listed, no prices found",200,https://io.net/pricing,404,L4,0,,False,True,,,https://io.net
+Render Network,decentralized,GPU prices in embedded JSON/JS,200,https://rendernetwork.com,200,,0,,True,True,,,https://rendernetwork.com
+Aethir,decentralized,"GPU models listed, no prices found",200,https://aethir.com/blog-posts/predictive-oncology-unveils-ath-digital-asset-treasury-to-power-strategic-compute-reserve-and-democratize-ai-infrastructure,200,B200 B300 H100 H200,0,,False,True,,,https://aethir.com
+Golem Network,decentralized,no GPU pricing found,200,https://www.golem.network,200,,0,,False,True,,,https://www.golem.network
+Nosana,decentralized,GPU prices in HTML,200,https://nosana.com,200,A100 A6000 H100,88,$0.048/h $0.048/h $0.064/h,False,True,,,https://nosana.com
+Spheron Network,decentralized,GPU prices in HTML,200,https://www.spheron.network/gpu-rental/,200,A100 B200 B300 GB200 GB300 H100 H200 L40S MI300X RTX4090 RTX5090 RTX6000,124,$0.80/hr $0.80/hr $ 0.80 /hr,True,True,,,https://www.spheron.network
+Theta EdgeCloud,decentralized,GPU prices in HTML,200,https://www.thetaedgecloud.com,200,A100 A6000 H100 H200 L40S RTX3090 RTX4090 RTX5090 T4 V100,39,$0.05 / hour $0.14 per GPU hour $1.99 per GPU hour,False,True,,,https://www.thetaedgecloud.com
+NetMind.ai,decentralized,"GPU models listed, no prices found",200,https://www.netmind.ai,200,A100 H100 L4 RTX4090,0,,False,True,,,https://www.netmind.ai
+Exabits,decentralized,no GPU pricing found,200,https://www.exabits.ai,200,,0,,False,True,,,https://www.exabits.ai
+Flux (RunOnFlux),decentralized,GPU prices in embedded JSON/JS,200,https://runonflux.com,200,,0,,True,True,,,https://runonflux.com
+iExec,decentralized,GPU prices in embedded JSON/JS,200,https://iex.ec/,200,,0,,True,True,,,https://iex.ec/
+Gensyn,decentralized,GPU prices in embedded JSON/JS,200,https://www.gensyn.ai,200,,0,,True,True,,,https://www.gensyn.ai
+Inference.net,decentralized,no GPU pricing found,200,https://inference.net,200,,0,,False,True,https://status.inference.net/api/v2/summary.json,All Systems Operational,https://inference.net
+Livepeer,decentralized,GPU prices in embedded JSON/JS,200,https://livepeer.org,200,,0,,True,True,,,https://livepeer.org
+Cudos,decentralized,no GPU pricing found,429,https://www.cudos.org,429,,0,,False,True,,,https://www.cudos.org
+Bittensor compute subnets,decentralized,GPU prices in embedded JSON/JS,200,https://www.bittensor.com/,200,,0,,True,True,,,https://www.bittensor.com/
+GPUNET,decentralized,GPU prices in HTML,200,https://www.gpu.net/,200,A100 B200 H100 H200 L40S,5,$2.20/GPU $2.10/GPU $1.62/GPU,False,True,,,https://www.gpu.net/
+Shadeform,aggregator,GPU prices in embedded JSON/JS,200,https://shadeform.com/prices,200,A100 H100 L40S,0,,True,True,,,https://shadeform.com/
+SF Compute,aggregator,GPU prices in embedded JSON/JS,200,https://sfcompute.com,200,,2,$ 4.29 /gpu $ 3.00 /gpu,True,True,https://status.sfcompute.com/api/v2/summary.json,All Systems Operational,https://sfcompute.com
+Prime Intellect,aggregator,GPU prices in HTML,200,https://www.primeintellect.ai/compute,200,B300 GB200 H100 H200,14,$3.60/hr $3.35 / hour $ 0.02 / hour,True,True,,,https://www.primeintellect.ai
+Mithril,aggregator,"GPU models listed, no prices found",200,https://mithril.ai,200,H100 H200,0,,False,True,https://status.mithril.ai/api/v2/summary.json,,https://mithril.ai
+NVIDIA DGX Cloud Lepton,aggregator,"GPU models listed, no prices found",200,https://www.nvidia.com/en-us/data-center/dgx-cloud-lepton/,200,GB200 GB300,0,,False,True,,,https://www.nvidia.com/en-us/data-center/dgx-cloud-lepton/
+Compute Exchange,aggregator,GPU prices in HTML,200,https://compute.exchange/reserved-gpu-rental,200,A100 B200 B300 GB200 GB300 H100 H200 L40S MI325X MI355X V100,6,$4.37/hr $5.99/hr $4.68/hr,True,True,,,https://compute.exchange
+Inference.ai,aggregator,GPU prices in embedded JSON/JS,200,https://www.inference.ai,200,B300,0,,True,True,,,https://www.inference.ai
+emma,aggregator,"GPU models listed, no prices found",200,https://www.emma.ms,200,H100,0,,False,True,,,https://www.emma.ms
+Parasail,aggregator,"GPU models listed, no prices found",200,https://www.parasail.io/pricing,200,B200 B300 H100 H200 RTX5090,0,,False,True,,,https://www.parasail.io
+CoreWeave,neocloud,GPU prices in HTML,200,https://www.coreweave.com/pricing,200,A100 A6000 B200 B300 GB200 GB300 H100 H200 L40 L40S V100,58,$55.08 / Hour $13.77 / Hour $150.40 / Hour,False,True,,,https://www.coreweave.com
+Lambda,neocloud,"GPU models listed, no prices found",200,https://lambda.com/pricing,200,A10 A100 A6000 B200 H100 H200 RTX6000 V100,0,,False,True,https://status.lambda.com/api/v2/summary.json,All Systems Operational,https://lambda.com/
+Crusoe,neocloud,GPU prices in HTML,200,https://www.crusoe.ai/cloud/pricing,200,A100 B200 B300 GB200 GB300 H100 H200 L40S MI300X MI355X,12,$9.90 / GPU-hr $8.50 / GPU-hr $5.40 / GPU-hr,False,True,,,https://www.crusoe.ai
+Together AI,neocloud,"GPU models listed, no prices found",200,https://www.together.ai,200,B200 B300 GB200 GB300 H100 H200,0,,False,True,,,https://www.together.ai
+Voltage Park,neocloud,"GPU models listed, no prices found",200,https://voltagepark.com/,200,H100 H200,0,,False,True,,,https://voltagepark.com/
+Fluidstack,neocloud,no GPU pricing found,429,https://www.fluidstack.io,429,,0,,False,True,,,https://www.fluidstack.io
+GMI Cloud,neocloud,GPU prices in HTML,200,https://www.gmicloud.ai/en/pricing,200,B200 GB200 GB300 H100 H200,4,$8.00 /GPU-hour $2.60 /GPU-hour $3.20 /GPU-hour,True,True,,,https://www.gmicloud.ai/en
+TensorWave,neocloud,GPU prices in embedded JSON/JS,200,https://tensorwave.com/solutions/gpu-workloads/ai-inference,200,B200 MI300X MI325X MI355X,0,,True,True,,,https://tensorwave.com
+Hot Aisle,neocloud,GPU prices in HTML,200,https://hotaisle.xyz/pricing,200,MI300X MI355X,5,$2.99/GPU $3.39/GPU $2.99/GPU,False,True,,,https://hotaisle.xyz
+Massed Compute,neocloud,GPU prices in HTML,200,https://vm.massedcompute.com/pricing,200,A100 A6000 B200 B300 H100 H200 L40 L40S RTX6000,298,$0.92/hr $2.19 /hr $4.38 /hr,True,True,,,https://massedcompute.com
+Cirrascale,neocloud,GPU prices in HTML,200,https://www.cirrascale.com/pricing,200,B200 B300 GB300 MI355X,6,$8.09/GPUhr $5.69/GPUhr $4.79/GPUhr,False,True,https://status.cirrascale.com/api/v2/summary.json,All Systems Operational,https://www.cirrascale.com
+Thunder Compute,neocloud,GPU prices in HTML,200,https://www.thundercompute.com/pricing,200,A100 A6000 H100 L40,14,$0.35 /hr $0.79 /hr $1.09 /hr,True,True,https://status.thundercompute.com/api/v2/summary.json,All Systems Operational,https://www.thundercompute.com
+Latitude.sh,neocloud,GPU prices in HTML,200,https://www.latitude.sh/pricing,200,B300 H100,35,$64/hr $24/hr $1.68/hr,True,True,https://status.latitude.sh/api/v2/summary.json,Partial System Outage,https://www.latitude.sh
+Boost Run,neocloud,"GPU models listed, no prices found",200,https://boostrun.com/,200,A100 B200 B300 GB300 H100 H200 L40S RTX6000,0,,False,True,,,https://boostrun.com/
+QumulusAI,neocloud,"GPU models listed, no prices found",200,https://www.qumulusai.com,200,B200 B300 GB300 H100 H200,0,,False,True,,,https://www.qumulusai.com
+Soluna,neocloud,unreachable,ERROR: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ver,,,,,,,,,,https://www.solunacomputing.com
+BluSky AI,neocloud,no GPU pricing found,200,https://www.bluskyai.com,200,,0,,False,True,,,https://www.bluskyai.com
+Bit Digital (WhiteFiber),neocloud,"GPU models listed, no prices found",200,https://www.whitefiber.com/cloud/compute,200,B300 GB300 H100,0,,False,True,,,https://www.whitefiber.com
+Hut 8 / Highrise AI,neocloud,"GPU models listed, no prices found",200,https://www.highrise.ai/gpus,200,A100 B200 B300 GB200 H100 H200,0,,False,True,,,https://www.highrise.ai/
+Denvr Dataworks,neocloud,GPU prices in HTML,200,https://www.denvr.com/pricing,200,A100 B200 GB200 H100 H200 MI300X,40,$3.87 / GPU $3.00 / GPU $2.00 / GPU,False,True,,,https://www.denvr.com
+BUZZ HPC,neocloud,"GPU models listed, no prices found",200,https://www.buzzhpc.ai,200,A6000 B200 B300 GB200 GB300 H100 H200,0,,False,True,,,https://www.buzzhpc.ai
+HIVE Digital Technologies,neocloud,no GPU pricing found,200,https://www.hivedigitaltechnologies.com,200,,0,,False,True,,,https://www.hivedigitaltechnologies.com
+Nebius,neocloud,GPU prices in embedded JSON/JS,200,https://nebius.com/prices,200,B200 B300 GB200 GB300 H100 H200 L40S,0,,True,True,https://status.nebius.com/api/v2/summary.json,All Systems Operational,https://nebius.com
+Nscale,neocloud,no GPU pricing found,200,https://www.nscale.com,200,,0,,False,True,https://status.nscale.com/api/v2/summary.json,All Systems Operational,https://www.nscale.com
+Hyperstack,neocloud,GPU prices in HTML,200,https://www.hyperstack.cloud/gpus-on-demand,200,A100 A6000 B200 B300 GB200 GB300 H100 H200 L40,50,$0.15/hr $1.90/hr $1.40 / hour,False,True,https://status.hyperstack.cloud/api/v2/summary.json,All Systems Operational,https://www.hyperstack.cloud
+Verda (DataCrunch),neocloud,GPU prices in HTML,200,https://verda.com/pricing,200,A100 A6000 B200 B300 GB300 H100 H200 L40S RTX6000 V100,180,$15.93/h $7.964/h $13.85/h,False,True,,,https://verda.com/
+Genesis Cloud,neocloud,unreachable,ERROR: URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert in,,,,,,,,,,https://www.genesiscloud.com
+Taiga Cloud,neocloud,"GPU models listed, no prices found",200,https://northerndata.de/taiga-cloud-by-northern-data-group,200,H100 H200,0,,False,True,,,https://northerndata.de/taiga-cloud-by-northern-data-group
+Radiant (Ori),neocloud,"GPU models listed, no prices found",200,https://radiant.co/gpus,200,GB300 H200,0,,False,True,,,https://radiant.co/ori
+Sesterce,neocloud,GPU prices in embedded JSON/JS,200,https://www.sesterce.com,200,,0,,True,True,,,https://www.sesterce.com
+Mistral Compute,neocloud,no GPU pricing found,200,https://mistral.ai,200,,0,,False,True,https://status.mistral.ai/api/v2/summary.json,All Systems Operational,https://mistral.ai
+evroc,neocloud,no GPU pricing found,200,https://evroc.com/,200,,0,,False,True,,,https://evroc.com/
+Nebul,neocloud,no GPU pricing found,403,https://nebul.com,403,,0,,False,True,,,https://nebul.com
+Sapience AI,neocloud,JavaScript-only page (needs browser),200,https://sapience.ai,200,,0,,False,True,,,https://sapience.ai
+Leafcloud,neocloud,GPU prices in embedded JSON/JS,200,https://www.leaf.cloud/pricing,200,A100 H100 RTX6000 V100,0,,False,True,,,https://www.leaf.cloud
+Cloudalize,neocloud,unreachable,ERROR: URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert,,,,,,,,,,https://www.cloudalize.com
+Qarnot,neocloud,no GPU pricing found,200,https://qarnot.com,200,,0,,False,True,,,https://qarnot.com
+Firmus / SMC,neocloud,GPU prices in embedded JSON/JS,200,https://firmus.co/aicloud/ai-cloud-compute,200,A100 GB300 H100 H200 L40S,0,,True,True,,,https://firmus.co
+IREN,neocloud,GPU prices in embedded JSON/JS,200,https://iren.com/solutions/gpu-cloud/ai-cloud,200,B200 B300 GB300 H100 H200,0,,True,True,,,https://iren.com
+Sharon AI,neocloud,GPU prices in HTML,200,https://sharonai.com/nvidia-l40s-gpu/,200,H100 H200 L40 L40S MI300X RTX3090,2,$0.99/hr 0.99/hr,False,True,,,https://sharonai.com
+Bitdeer AI,neocloud,GPU prices in embedded JSON/JS,200,https://www.bitdeer.ai/en,200,GB200 GB300,0,,True,True,,,https://www.bitdeer.ai/en
+Aolani Cloud,neocloud,unreachable,ERROR: URLError: <urlopen error [WinError 10060] A connection attempt failed bec,,,,,,,,,,https://aolani.cloud
+Datasection,neocloud,"GPU models listed, no prices found",200,https://www.datasection.co.jp,200,B200,0,,False,True,,,https://www.datasection.co.jp
+Sakura Internet,neocloud,GPU prices in embedded JSON/JS,200,https://ai.sakura.ad.jp/gpu/,200,B200 H100 H200 V100,0,,True,True,,,https://www.sakura.ad.jp
+GMO GPU Cloud,neocloud,"GPU models listed, no prices found",200,https://gpucloud.gmo,200,B300 H200,0,,False,True,,,https://gpucloud.gmo
+Visionbay.ai,neocloud,GPU prices in HTML,200,https://visionbay.ai/en/pricing,200,B300 GB200 GB300 H100,2,$4 / hour $9.5/ hour,True,True,,,https://visionbay.ai/en/home
+FPT AI Factory,neocloud,"GPU models listed, no prices found",200,https://fptcloud.com/product/gpu-server/,200,A10 A100 H100 H200 RTX3090 RTX4090 T4 V100,0,,False,True,,,https://fptcloud.com
+Siam AI Cloud,neocloud,"GPU models listed, no prices found",200,https://siam.ai,200,B200 H100 H200,0,,False,True,,,https://siam.ai
+YTL AI Cloud,neocloud,no GPU pricing found,200,https://www.ytlailabs.com,200,,0,,False,True,,,https://www.ytlailabs.com
+Yotta Shakti Cloud,neocloud,GPU prices in HTML,200,https://shakticloud.ai/pricing/,200,B200 B300 H100 L40S,7,"₹ 7,300 /GPU ₹ 16,060/GPU ₹ 264 / GPU",False,True,,,https://shakticloud.ai
+Neysa,neocloud,GPU prices in HTML,200,https://neysa.ai/pricing/,200,B300 H100 H200 L4 L40S MI300X,8,$4.72 / hour $4.39 / hour $1.95 / hour,False,True,,,https://neysa.ai
+E2E Networks,neocloud,GPU prices in HTML,200,https://www.e2enetworks.com/pricing,200,A100 B200 B300 H100 H200 L4 L40S T4 V100,87,₹30/hr $7.99 /hr $7.99 /hr,True,True,,,https://www.e2enetworks.com
+NeevCloud,neocloud,"GPU models listed, no prices found",403,https://www.neevcloud.com/pricing,403,L4,0,,False,True,,,https://www.neevcloud.com
+Jarvislabs,neocloud,GPU prices in HTML,200,https://jarvislabs.ai,200,A100 B200 H100 H200 L4 RTX6000,12,$4.59/hr $3.49/hr $4.59 /hour,True,True,,,https://jarvislabs.ai
+Core42,neocloud,no GPU pricing found,200,https://www.core42.ai,200,,0,,False,True,,,https://www.core42.ai
+Modal,serverless,GPU prices in HTML,200,https://modal.com/pricing,200,A10 A100 A10G B200 B300 H100 H200 L4 L40S T4,2,$3 / GPU-hr $3.95 / GPU-hr,False,True,,,https://modal.com
+Replicate,serverless,GPU prices in HTML,200,https://replicate.com/pricing,200,A100 H100 H200 L40S T4,72,$ 0.36 /hr $ 5.04 /hr $ 10.08 /hr,False,True,,,https://replicate.com
+Baseten,serverless,GPU prices in embedded JSON/JS,200,https://www.baseten.co/pricing/,200,A100 A10G B200 H100 L4 T4,0,,True,True,https://status.baseten.co/api/v2/summary.json,All Systems Operational,https://www.baseten.co
+Beam,serverless,GPU prices in HTML,200,https://www.beam.cloud/pricing,200,A10 A100 A6000 B200 B300 H100 H200 L4 L40 L40S RTX4090 RTX5090 RTX6000 V100,83,$0.06 /hr $0.06 /hr $ 2.97 /hr,True,True,https://status.beam.cloud/api/v2/summary.json,All Systems Operational,https://www.beam.cloud
+Cerebrium,serverless,"GPU models listed, no prices found",200,https://cerebrium.ai/pricing,200,A10 A100 B200 H100 H200 L4 L40S T4,0,,False,True,,,https://cerebrium.ai/
+fal.ai,serverless,GPU prices in HTML,200,https://fal.ai/pricing,200,B200 B300 GB200 H100 H200,26,$2.49/hr $12.99/h $5.99/h,False,True,https://status.fal.ai/api/v2/summary.json,,https://fal.ai
+Koyeb,serverless,GPU prices in HTML,200,https://www.koyeb.com/pricing,200,A100 A6000 B200 H100 H200 L4 L40S,98,$ 0.75 /hour $ 1.20 /hour $ 1.60 /hour,True,True,https://status.koyeb.com/api/v2/summary.json,,https://www.koyeb.com
+Northflank,serverless,GPU prices in HTML,200,https://northflank.com/pricing,200,A100 B200 H100 H200 L4,14,$0.80 / hour $1.42 / hour $1.76 / hour,False,True,https://status.northflank.com/api/v2/summary.json,,https://northflank.com
+Fireworks AI,serverless,GPU prices in HTML,200,https://fireworks.ai/pricing,200,B200 B300 GB300 H100 H200,1,$8.00 / GPU-hour,True,True,https://status.fireworks.ai/api/v2/summary.json,All Systems Operational,https://fireworks.ai
+DeepInfra,serverless,GPU prices in HTML,200,https://deepinfra.com/pricing,200,A100 B200 B300 H100 H200,5,$1.49 / GPU-hour $2.90 / GPU-hour $3.49 / GPU-hour,True,True,,,https://deepinfra.com
+Novita AI,serverless,GPU prices in embedded JSON/JS,200,https://novita.ai,200,,0,,True,True,,,https://novita.ai
+Atlas Cloud,serverless,GPU prices in embedded JSON/JS,200,https://www.atlascloud.ai,200,,0,,True,True,,,https://www.atlascloud.ai
+Cloudflare Workers AI,serverless,no GPU pricing found,200,https://developers.cloudflare.com/workers-ai/platform/pricing/,200,,0,,False,True,,,https://developers.cloudflare.com/workers-ai/platform/pricing/
+Hugging Face Inference Endpoints,serverless,GPU prices in HTML,200,https://huggingface.co/pricing,200,A100 A10G H200 L4 L40S T4,2,$0.033/hour 0.033/hour,False,True,,,https://huggingface.co/pricing
+Lightning AI,serverless,GPU prices in HTML,200,https://lightning.ai/pricing,200,A100 B200 H100 H200 L4 L40S T4,70,$0.51 /hr $0.99 /hr $2.22 /hr,False,True,https://status.lightning.ai/api/v2/summary.json,All Systems Operational,https://lightning.ai
+Brev.dev (NVIDIA),serverless,JavaScript-only page (needs browser),200,https://brev.nvidia.com,200,,0,,False,True,,,https://brev.nvidia.com
+Saturn Cloud,serverless,GPU prices in HTML,200,https://saturncloud.io,200,B200 B300 GB300 H100 H200 L40S,12,$1.25 /GPU-hr $3.80 /GPU-hr $5.95 /GPU-hr,False,True,,,https://saturncloud.io
+VESSL,serverless,GPU prices in HTML,200,https://vessl.ai/en,200,A100 B200 B300 GB300 H100 H200 L40S,24,$4.49 /hr $3.57 /hr $1.77 /hr,True,True,,,https://vessl.ai/en
+Qubrid,serverless,GPU prices in embedded JSON/JS,200,https://www.qubrid.com,200,,2,$1.38 /hr 1.38 /hr,True,True,,,https://www.qubrid.com
+Vultr,hosting,no GPU pricing found,403,https://www.vultr.com,403,,0,,False,True,,,https://www.vultr.com
+DigitalOcean,hosting,GPU prices in embedded JSON/JS,200,https://www.digitalocean.com/pricing,200,,6,$ 0.0535 /hr $1.91 /GPU $ 0.76 /GPU,True,True,https://status.digitalocean.com/api/v2/summary.json,All Systems Operational,https://www.digitalocean.com
+Akamai / Linode,hosting,no GPU pricing found,200,https://www.akamai.com/cloud/pricing,200,,4,$0.0075/hr $0.0075/hr 0.0075/hr,False,True,https://status.linode.com/api/v2/summary.json,All Systems Operational,https://www.linode.com
+Liquid Web,hosting,no GPU pricing found,200,https://www.liquidweb.com,200,,0,,False,True,https://status.liquidweb.com/api/v2/summary.json,Partially Degraded Service,https://www.liquidweb.com
+Rackspace,hosting,no GPU pricing found,200,https://www.rackspace.com,200,,0,,False,True,,,https://www.rackspace.com
+Servers.com,hosting,no GPU pricing found,200,https://www.servers.com,200,,0,,False,True,,,https://www.servers.com
+TELUS,hosting,no GPU pricing found,403,https://www.telus.com,403,,0,,False,True,,,https://www.telus.com
+OVHcloud,hosting,GPU prices in HTML,200,https://www.ovhcloud.com/en-in/public-cloud/prices/,200,A10 A100 B300 H100 H200 L4 L40S T4 V100,30,₹0.0287/hour ₹0.0424/hour ₹0.0504/hour,True,True,,,https://www.ovhcloud.com/en-in/
+Scaleway,hosting,GPU prices in embedded JSON/JS,200,https://www.scaleway.com/en/,200,B300 H100 L4 L40S,0,,True,True,https://status.scaleway.com/api/v2/summary.json,Minor Service Outage,https://www.scaleway.com/en/
+Outscale,hosting,"GPU models listed, no prices found",200,https://en.outscale.com/pricing/,200,A100 H100 H200 L40 V100,0,,False,True,https://status.outscale.com/api/v2/summary.json,All Systems Operational,https://en.outscale.com
+Orange Business,hosting,no GPU pricing found,200,https://www.orange-business.com,200,,0,,False,True,,,https://www.orange-business.com
+Bull (Eviden),hosting,no GPU pricing found,200,https://eviden.com,200,,0,,True,True,,,https://eviden.com
+Hetzner,hosting,no GPU pricing found,200,https://www.hetzner.com/dedicated-rootserver/matrix-gpu/,200,,8,€ 0.3429 per hour € 1.6009 per hour € 2.4022 per hour,False,True,,,https://www.hetzner.com
+IONOS,hosting,no GPU pricing found,200,https://www.ionos.com,200,,0,,False,True,,,https://www.ionos.com
+STACKIT,hosting,no GPU pricing found,200,https://stackit.com/de,200,,0,,False,True,,,https://stackit.com/de
+T Cloud Public,hosting,unreachable,ERROR: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ver,,,,,,,,,,https://www.open-telekom-cloud.com
+Gcore,hosting,"GPU models listed, no prices found",200,https://gcore.com,200,L4,0,,False,False,https://status.gcore.com/api/v2/summary.json,,https://gcore.com
+Seeweb,hosting,"GPU models listed, no prices found",200,https://www.seeweb.it/prodotti/cloud-server-gpu,200,A100 A6000 B300 H100 H200 L4 L40S MI300X RTX6000,0,,False,True,,,https://www.seeweb.it
+Aruba Cloud,hosting,unreachable,ERROR: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ver,,,,,,,,,,https://www.arubacloud.com
+Fastweb AI Factory,hosting,"GPU models listed, no prices found",200,https://www.fastweb.it/pricing,404,L4,0,,False,True,,,https://www.fastweb.it
+Leaseweb,hosting,JavaScript-only page (needs browser),200,https://www.leaseweb.com,200,,0,,False,True,,,https://www.leaseweb.com
+Exoscale,hosting,"GPU models listed, no prices found",200,https://www.exoscale.com/pricing/,200,B300 L4 V100,0,,False,True,,,https://www.exoscale.com
+Infomaniak,hosting,GPU prices in HTML,200,https://www.infomaniak.com/en/hosting/gpu,200,A100 H100 L4 L40S T4,5,"0,7617 € / hour 1,5667 € / hour 0,243 € / hour",False,True,,,https://www.infomaniak.com/en
+Swisscom AI Factory,hosting,unreachable,ERROR: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ver,,,,,,,,,,https://www.swisscom.ch
+CloudSigma,hosting,"GPU models listed, no prices found",403,https://www.cloudsigma.com,403,L4,0,,False,True,https://status.cloudsigma.com/api/v2/summary.json,All Systems Operational,https://www.cloudsigma.com
+UpCloud,hosting,no GPU pricing found,403,https://upcloud.com,403,,0,,False,True,https://status.upcloud.com/api/v2/summary.json,All Systems Operational,https://upcloud.com
+Civo,hosting,GPU prices in HTML,200,https://www.civo.com/pricing,200,A100 B200 B300 H100 H200 L40S,87,$1.29 per hour $1.19 per hour $1.09 per hour,False,True,,,https://www.civo.com
+HOSTKEY,hosting,GPU prices in HTML,200,https://hostkey.com/gpu-dedicated-servers/,200,A100 A6000 GB200 H100 L4 RTX3090 RTX4090 RTX5090 RTX6000,2,€0.471/hour 0.471/hour,False,True,,,https://hostkey.com
+LeaderGPU,hosting,"GPU models listed, no prices found",200,https://www.leadergpu.com,200,A10 A100 A6000 H100 H200 L40S RTX3090 RTX4090 RTX5090 RTX6000,0,,False,True,,,https://www.leadergpu.com
+Proact IT,hosting,no GPU pricing found,403,https://www.proact.eu,403,,0,,False,True,,,https://www.proact.eu
+Telenor AI Factory,hosting,"GPU models listed, no prices found",200,https://www.telenor.com/pricing,404,L4,0,,False,True,,,https://www.telenor.com
+Singtel RE:AI,hosting,"GPU models listed, no prices found",200,https://www.singtel.com/pricing,404,L4,0,,False,True,,,https://www.singtel.com
+Zenlayer,hosting,no GPU pricing found,200,https://www.zenlayer.com,200,,0,,False,True,,,https://www.zenlayer.com
+VNG Cloud,hosting,"GPU models listed, no prices found",200,https://vngcloud.vn/en/product/gpu-cloud,200,H100 L40S RTX4090 RTX5090,0,,False,True,,,https://vngcloud.vn
+Viettel IDC,hosting,no GPU pricing found,200,https://viettelidc.com.vn,200,,0,,False,True,,,https://viettelidc.com.vn
+GPUhub,hosting,GPU prices in HTML,200,https://irendering.net/price/,200,RTX4090 RTX5090,10,$8.20/h $15/h $30/h,False,True,,,https://irendering.net/
+Lintasarta,hosting,"GPU models listed, no prices found",200,https://www.lintasarta.net/deka-gpu/,200,H100 L40S,0,,False,True,,,https://www.lintasarta.net
+Telkom Indonesia,hosting,no GPU pricing found,504,https://www.telkom.co.id,504,,0,,False,True,,,https://www.telkom.co.id
+Biznet Gio,hosting,GPU prices in embedded JSON/JS,200,https://www.biznetgio.com/pricelist,200,H200 L4 T4,0,,True,True,,,https://www.biznetgio.com
+Telekom Malaysia,hosting,no GPU pricing found,200,https://www.tm.com.my,200,,0,,False,True,,,https://www.tm.com.my
+Maxis,hosting,no GPU pricing found,200,https://www.maxis.com.my/en/home/,200,,0,,False,True,,,https://www.maxis.com.my/en/home/
+SoftBank,hosting,JavaScript-only page (needs browser),200,https://www.softbank.jp,200,,0,,False,True,,,https://www.softbank.jp
+KDDI,hosting,no GPU pricing found,200,https://www.kddi.com,200,,0,,False,True,,,https://www.kddi.com
+NTT Communications,hosting,no GPU pricing found,200,https://www.ntt.com/index.html,200,,0,,False,True,,,https://www.ntt.com/index.html
+Naver Cloud,hosting,GPU prices in embedded JSON/JS,200,https://www.ncloud.com/pricing,404,L4,0,,True,True,,,https://www.ncloud.com
+SK Telecom,hosting,JavaScript-only page (needs browser),200,https://www.sktelecom.com,200,,0,,False,True,,,https://www.sktelecom.com
+KT Cloud,hosting,JavaScript-only page (needs browser),200,https://cloud.kt.com,200,,0,,False,True,,,https://cloud.kt.com
+Samsung SDS,hosting,"GPU models listed, no prices found",200,http://www.samsungsds.com/en/case-study/vessl-ai-scp-gpuaas.html,200,A100 H100,0,,False,True,,,http://www.samsungsds.com/en/index.html
+Kingsoft Cloud,hosting,"GPU models listed, no prices found",200,https://www.ksyun.com/nv/product/GPU,200,T4 V100,0,,False,True,,,https://www.ksyun.com
+Datacom,hosting,no GPU pricing found,403,https://datacom.com,403,,0,,False,True,,,https://datacom.com
+Tata Communications,hosting,GPU prices in HTML,200,https://www.tatacommunications.com/cloud/cloud-ai/gpu,200,H100 H200 L4 L40S,9,"₹3,905 /hour ₹4,247 /hour ₹4,122 /hour",False,True,,,https://www.tatacommunications.com
+Sify Technologies,hosting,"GPU models listed, no prices found",200,https://www.sifytechnologies.com/news/sify-announces-pay-per-use-colocation-pricing-at-all-nvidia-certified-ai-ready-hyperscale-data-center-campuses-across-india/,200,B200 GB200 GB300 H100 H200,0,,False,True,,,https://www.sifytechnologies.com
+du,hosting,JavaScript-only page (needs browser),200,https://www.du.ae/personal,200,,0,,True,False,,,https://www.du.ae/personal
+Ooredoo,hosting,no GPU pricing found,403,https://www.ooredoo.com,403,,0,,False,True,,,https://www.ooredoo.com
+Claro Brasil,hosting,"GPU models listed, no prices found",200,https://www.claro.com.br/pricing,404,T4,0,,False,True,,,https://www.claro.com.br
+Cassava AI,hosting,unreachable,ERROR: URLError: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognize,,,,,,,,,,https://www.cassava.co
+AWS,hyperscaler,no GPU pricing found,200,https://aws.amazon.com/ec2/pricing/on-demand/,200,,0,,False,True,,,https://aws.amazon.com/ec2/pricing/on-demand/
+Google Cloud,hyperscaler,no GPU pricing found,200,https://cloud.google.com/products/compute/pricing,200,,0,,False,True,,,https://cloud.google.com/products/compute/pricing
+Microsoft Azure,hyperscaler,no GPU pricing found,200,https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/,200,,0,,False,True,,,https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/
+Oracle Cloud,hyperscaler,GPU prices in HTML,200,https://www.oracle.com/cloud/price-list/#pricing-compute,200,A10 A100 B200 B300 GB200 GB300 H100 H200 L40S MI300X MI355X V100,1,$0.25 per hour,False,True,,,https://www.oracle.com/cloud/price-list/#pricing-compute
+IBM Cloud,hyperscaler,"GPU models listed, no prices found",200,https://www.ibm.com/products/gpu-ai-accelerator,200,B300 MI300X,0,,False,True,,,https://www.ibm.com/products/cloud
+Alibaba Cloud,hyperscaler,no GPU pricing found,200,https://www.alibabacloud.com,200,,0,,False,True,,,https://www.alibabacloud.com
+Tencent Cloud,hyperscaler,no GPU pricing found,200,https://www.tencentcloud.com,200,,0,,False,True,,,https://www.tencentcloud.com
+Huawei Cloud,hyperscaler,no GPU pricing found,200,https://www.huaweicloud.com/intl/en-us/,200,,0,,False,True,,,https://www.huaweicloud.com/intl/en-us/
+Baidu AI Cloud,hyperscaler,unreachable,ERROR: URLError: <urlopen error timed out>,,,,,,,,,,https://intl.cloud.baidu.com
+BytePlus,hyperscaler,no GPU pricing found,200,https://www.byteplus.com/en,200,,0,,False,True,,,https://www.byteplus.com/en

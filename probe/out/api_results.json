@@ -1,0 +1,372 @@
+[
+ {
+  "provider": "Vast.ai",
+  "endpoint": "GET console.vast.ai/api/v0/bundles",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "price/hr, GPU count, VRAM, CPU, RAM, disk, bandwidth, reliability score, geolocation, rentable state",
+  "sample": "7 H100 SXM offers; $/GPU-hr min 1.73, median 3.40; reliability median 0.939; countries 4",
+  "note": ""
+ },
+ {
+  "provider": "RunPod",
+  "endpoint": "POST api.runpod.io/graphql gpuTypes",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "secure/community price, spot bid, stock status per GPU type",
+  "sample": "48 GPU types; H100 rows: H100 SXM sec 4.39 com 2.69 stock Low; H100 NVL sec 3.19 com 2.59 stock Low; H100 PCIe sec 2.89 com 1.99 stock None",
+  "note": ""
+ },
+ {
+  "provider": "TensorDock",
+  "endpoint": "GET marketplace.tensordock.com/api/v0/client/deploy/hostnodes",
+  "http_status": 200,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "<!doctype html>\n<html lang=\"en\">\n\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, shrink-to-fit=no\" />\n    <title>TensorDock is now Ligh",
+  "note": ""
+ },
+ {
+  "provider": "TensorDock",
+  "endpoint": "GET dashboard.tensordock.com/api/v2/hostnodes",
+  "http_status": 410,
+  "works_without_key": false,
+  "needs_key": false,
+  "fields": "",
+  "sample": "{\"error\":\"gone\",\"message\":\"The TensorDock API has been shut down. TensorDock is now Lightning AI.\",\"url\":\"https://lightning.ai\"}",
+  "note": ""
+ },
+ {
+  "provider": "Akash Network",
+  "endpoint": "GET console-api.akash.network/v1/gpu-prices",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "per-model availability (allocated/total) and bid prices",
+  "sample": "{\"availability\": {\"total\": 409, \"available\": 179}, \"models\": [{\"vendor\": \"nvidia\", \"model\": \"a100\", \"ram\": \"40Gi\", \"interface\": \"SXM4\", \"availability\": {\"total\": 2, \"available\": 2}, \"providerAvailability\": {\"total\": 1, \"",
+  "note": ""
+ },
+ {
+  "provider": "Akash Network",
+  "endpoint": "GET console-api.akash.network/v1/gpu",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "per-model availability (allocated/total) and bid prices",
+  "sample": "{\"gpus\": {\"total\": {\"allocatable\": 409, \"allocated\": 229}, \"details\": {\"nvidia\": [{\"model\": \"a100\", \"ram\": \"40Gi\", \"interface\": \"SXM4\", \"allocatable\": 2, \"allocated\": 0}, {\"model\": \"a100\", \"ram\": \"80Gi\", \"interface\": \"SX",
+  "note": ""
+ },
+ {
+  "provider": "Clore.ai",
+  "endpoint": "GET api.clore.ai/v1/marketplace",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "per-server GPUs, price, rented state",
+  "sample": "3017 servers listed",
+  "note": ""
+ },
+ {
+  "provider": "Hyperbolic",
+  "endpoint": "POST api.hyperbolic.xyz/v1/marketplace",
+  "http_status": 404,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "{\"detail\":\"Not Found\"}",
+  "note": ""
+ },
+ {
+  "provider": "Lambda",
+  "endpoint": "GET cloud.lambda.ai/api/v1/instance-types",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "price_cents_per_hour, regions with capacity (with key)",
+  "sample": "{\"error\": {\"code\":\"global/invalid-api-key\",\"message\":\"No API key was provided.\",\"suggestion\":\"Make sure to pass an API key in the AUTHORIZATION header when maki",
+  "note": ""
+ },
+ {
+  "provider": "Microsoft Azure",
+  "endpoint": "GET prices.azure.com/api/retail/prices",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "price per SKU per region, spot and reserved",
+  "sample": "742 H100 price rows (page 1): Standard_NC40ads_H100_v5 uaenorth $9.98/hr; Standard_NC80adis_H100_v5 uksouth $17.45/hr; Standard_ND96isr_H100_v5 westus3 $98.32/hr",
+  "note": ""
+ },
+ {
+  "provider": "AWS",
+  "endpoint": "GET pricing.us-east-1.amazonaws.com .../AmazonEC2/current/region_index.json",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "on-demand and reserved prices per instance type per region (per-region files are hundreds of MB); spot needs AWS credentials",
+  "sample": "107 regional price files",
+  "note": ""
+ },
+ {
+  "provider": "Google Cloud",
+  "endpoint": "GET cloudbilling.googleapis.com/v1/services/{compute}/skus",
+  "http_status": 403,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "SKU prices incl. GPUs (with free API key)",
+  "sample": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\":",
+  "note": ""
+ },
+ {
+  "provider": "Oracle Cloud",
+  "endpoint": "GET apexapps.oracle.com/pls/apex/cetools/api/v1/products",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "list price per product incl. GPU shapes",
+  "sample": "26 GPU products: Oracle Cloud VMware Solution - BM.GPU.A10.64  $16; Oracle Cloud VMware Solution - BM.GPU.A10.64  $13; Oracle Cloud VMware Solution - BM.GPU.A10.64  $11",
+  "note": ""
+ },
+ {
+  "provider": "Vultr",
+  "endpoint": "GET api.vultr.com/v2/plans?type=vcg",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "GPU plan, GPU type, VRAM, monthly/hourly cost, regions with the plan",
+  "sample": "3 GPU plans, 0 with H100; e.g. ",
+  "note": ""
+ },
+ {
+  "provider": "Akamai / Linode",
+  "endpoint": "GET api.linode.com/v4/linode/types",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "GPU count, price hourly/monthly, region price overrides",
+  "sample": "13 GPU types; e.g. Dedicated 32GB + RTX6000 GPU x1 $1.5/hr; Dedicated 64GB + RTX6000 GPU x2 $3.0/hr",
+  "note": ""
+ },
+ {
+  "provider": "OVHcloud",
+  "endpoint": "GET api.ovh.com/1.0/order/catalog/public/cloud",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "hourly/monthly price per instance flavour incl. GPUs",
+  "sample": "20 hourly GPU flavours: ai-app.a100-1-gpu.hour.consumption 3.00 EUR; ai-app.h100-1-gpu.hour.consumption 3.10 EUR; ai-app.h200-4-gpu.hour.consumption 23.12 EUR",
+  "note": ""
+ },
+ {
+  "provider": "Scaleway",
+  "endpoint": "GET api.scaleway.com/product-catalog/v2alpha1/public-catalog/products",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "price per product, zone, GPU specs",
+  "sample": "1000 products, 3 mention GPU models",
+  "note": ""
+ },
+ {
+  "provider": "Hetzner",
+  "endpoint": "GET api.hetzner.cloud/v1/server_types",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "cloud server prices (GPU servers are dedicated, priced on website)",
+  "sample": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003\u0015�A\n�0\f\u0004���=�����E��`�\\,��8י��9��nBTdo9Ns})�p3�\u001d\f�؋Fq>�N�Z\u001f<�X?\u0000\u0000\u0000",
+  "note": ""
+ },
+ {
+  "provider": "DigitalOcean",
+  "endpoint": "GET api.digitalocean.com/v2/sizes",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "GPU droplet sizes, price, regions (with token)",
+  "sample": "{\"id\": \"Unauthorized\", \"message\": \"Unable to authenticate you\" }",
+  "note": ""
+ },
+ {
+  "provider": "Shadeform",
+  "endpoint": "GET api.shadeform.ai/v1/instances/types",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": false,
+  "fields": "instance types across clouds",
+  "sample": "278 instance types",
+  "note": ""
+ },
+ {
+  "provider": "Prime Intellect",
+  "endpoint": "GET api.primeintellect.ai/api/v1/availability",
+  "http_status": 403,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "price and stock per provider and GPU (with key)",
+  "sample": "{\"detail\":\"Not authenticated\"}",
+  "note": ""
+ },
+ {
+  "provider": "Hyperstack",
+  "endpoint": "GET infrahub-api.nexgencloud.com/v1/core/flavors",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "{\n    \"status\": false,\n    \"message\": \"Unauthorized\",\n    \"error_reason\": \"unauthorized\"\n}\n",
+  "note": ""
+ },
+ {
+  "provider": "Verda (DataCrunch)",
+  "endpoint": "GET api.datacrunch.io/v1/instance-types",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": null,
+  "fields": "",
+  "sample": "[{\"best_for\": [], \"cpu\": {\"description\": \"32 CPU\", \"number_of_cores\": 32}, \"deploy_warning\": null, \"description\": \"Dedicated Hardware Instance\", \"gpu\": {\"description\": \"1x GB300 SXM6 288GB\", \"number_o",
+  "note": ""
+ },
+ {
+  "provider": "Genesis Cloud",
+  "endpoint": "GET api.genesiscloud.com/compute/v1/instance-types",
+  "http_status": null,
+  "works_without_key": false,
+  "needs_key": null,
+  "fields": "",
+  "sample": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or establishe",
+  "note": ""
+ },
+ {
+  "provider": "Civo",
+  "endpoint": "GET api.civo.com/v2/sizes",
+  "http_status": 403,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "{\"code\":\"authentication_access_denied\",\"reason\":\"Access denied, you don't have permission on this resource\"}\n",
+  "note": ""
+ },
+ {
+  "provider": "UpCloud",
+  "endpoint": "GET api.upcloud.com/1.3/price",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "{\n   \"error\" : {\n      \"error_code\" : \"AUTHENTICATION_REQUIRED\",\n      \"error_message\" : \"The use of this API requires authentication. Create your account at https://www.upcloud.com/.\"\n   }\n}\n",
+  "note": ""
+ },
+ {
+  "provider": "Paperspace",
+  "endpoint": "GET api.paperspace.com/v1/machines",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "{\"message\":\"You must be logged in to access this method.\",\"code\":\"UNAUTHORIZED\"}",
+  "note": ""
+ },
+ {
+  "provider": "Massed Compute",
+  "endpoint": "GET vm.massedcompute.com/api/v1/inventory",
+  "http_status": 403,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000��Xys�:��*\u001c��g{#ڼt��R�N��A���r�$H��%ޔ+�}@�I�Iޛ�7N������F\u0003\r4��o�B�\u000e�\u0011᤾��c]\u0012\u001e\b��\u0006\fȍ��$\b�O\u001fS�z��<KR\u0002\u0010~�� ������J���\u0014`�4\"�9C�cC\b�\u0014�Z\u0015�\u0006a��\u001e\u001b),ӇZɀ0\u001c\u0010'0}�hc���\u0005Ğ��\u0010�\u0011H��G��\u001eG�\r�\n\u0005����8��4y�\u0015�(0a�\f",
+  "note": ""
+ },
+ {
+  "provider": "Cudo Compute",
+  "endpoint": "GET rest.compute.cudo.org/v1/vms/machine-types",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": null,
+  "fields": "",
+  "sample": "{\"machineTypes\": [{\"dataCenterId\": \"no-kristiansand-1\", \"machineType\": \"epyc-genoa-l40s-graphics\", \"cpuModel\": \"host-passthrough\", \"gpuModel\": \"L40S (graphics mode)\", \"gpuModelId\": \"nvidia-l40s-graphi",
+  "note": ""
+ },
+ {
+  "provider": "SaladCloud",
+  "endpoint": "GET api.salad.com/api/public/organizations/x/gpu-classes",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "{\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.2\",\"title\":\"Unauthorized\",\"status\":401,\"traceId\":\"00-27beecdc5cb08fcf943dec80caf9ab43-dbcdbf4d431503f1-01\"}",
+  "note": ""
+ },
+ {
+  "provider": "Exoscale",
+  "endpoint": "GET api-ch-gva-2.exoscale.com/v2/instance-type",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": null,
+  "fields": "",
+  "sample": "{\"instance-types\": [{\"id\": \"71004023-bb72-4a97-b1e9-bc66dfce9470\", \"cpus\": 1, \"memory\": 536870912, \"size\": \"micro\", \"family\": \"standard\", \"zones\": [\"ch-dk-2\", \"de-fra-1\", \"hr-zag-1\", \"at-vie-2\", \"de-m",
+  "note": ""
+ },
+ {
+  "provider": "Koyeb",
+  "endpoint": "GET app.koyeb.com/v1/catalog/instances",
+  "http_status": 200,
+  "works_without_key": true,
+  "needs_key": null,
+  "fields": "",
+  "sample": "{\"instances\": [{\"id\": \"4-gpu-tenstorrent-n300s\", \"description\": \"4x Tenstorrent Wormhole\\u2122 n300s\", \"vcpu\": 16, \"memory\": \"128GB\", \"disk\": \"320GB\", \"price_per_second\": \"0.0\", \"price_hourly\": \"0.0\",",
+  "note": ""
+ },
+ {
+  "provider": "Novita AI",
+  "endpoint": "GET api.novita.ai/gpu-instance/openapi/v1/products",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "{\"code\":401, \"reason\":\"UNAUTHORIZED\", \"message\":\"authorization not found\", \"metadata\":{}}",
+  "note": ""
+ },
+ {
+  "provider": "Nebius",
+  "endpoint": "GET api.nebius.cloud/",
+  "http_status": 404,
+  "works_without_key": false,
+  "needs_key": null,
+  "fields": "",
+  "sample": "",
+  "note": ""
+ },
+ {
+  "provider": "SF Compute",
+  "endpoint": "GET api.sfcompute.com/v0/orders",
+  "http_status": 404,
+  "works_without_key": false,
+  "needs_key": null,
+  "fields": "",
+  "sample": "",
+  "note": ""
+ },
+ {
+  "provider": "Theta EdgeCloud",
+  "endpoint": "GET api.thetaedgecloud.com/resource/vm_type/list",
+  "http_status": 404,
+  "works_without_key": false,
+  "needs_key": null,
+  "fields": "",
+  "sample": "{\"status\":\"error\",\"message\":\"API Not Found\"}",
+  "note": ""
+ },
+ {
+  "provider": "Jarvislabs",
+  "endpoint": "GET backendprod.jarvislabs.net/misc/server_meta",
+  "http_status": 401,
+  "works_without_key": false,
+  "needs_key": true,
+  "fields": "",
+  "sample": "{\"message\":\"Not authenticated\"}",
+  "note": ""
+ }
+]
