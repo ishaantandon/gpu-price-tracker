@@ -164,7 +164,7 @@ const SOURCE_INFO = {
 
 function renderSources() {
   $("#sources tbody").innerHTML = Object.entries(META.sources || {}).map(([k, s]) => `<tr><td><b>${esc(k)}</b></td>
-    <td class="${s.ok ? "yes" : "no"}">${s.ok ? "OK" : "Failed: " + esc(s.error)}</td><td class="num">${s.offers ?? "–"}</td><td>${esc(SOURCE_INFO[k] || "")}</td></tr>`).join("");
+    <td class="${s.ok ? "yes" : "no"}">${s.ok ? "OK" : "Failed: " + esc(s.error) + (s.data_from ? `<span class="sub2">showing data from ${esc(s.data_from)}</span>` : "")}</td><td class="num">${s.offers ?? "–"}</td><td>${esc(SOURCE_INFO[k] || "")}</td></tr>`).join("");
 }
 
 function showTab(name) {

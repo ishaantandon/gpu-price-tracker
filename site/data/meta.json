@@ -1,67 +1,68 @@
 {
- "generated_at": "2026-12-14T18:07:07Z",
+ "generated_at": "2026-12-14T18:11:32Z",
  "eur_usd": 1.0754,
- "offers": 6506,
- "providers_with_offers": 20,
+ "offers": 7704,
+ "providers_with_offers": 21,
  "sources": {
   "vast": {
    "ok": true,
-   "offers": 2047,
-   "seconds": 140.7
+   "offers": 2060,
+   "seconds": 148.9
   },
   "runpod": {
    "ok": true,
    "offers": 67,
-   "seconds": 0.4
+   "seconds": 0.8
   },
   "akash": {
    "ok": true,
    "offers": 24,
-   "seconds": 0.2
+   "seconds": 1.1
   },
   "clore": {
    "ok": true,
-   "offers": 3088,
-   "seconds": 0.5
+   "offers": 3085,
+   "seconds": 5.3
   },
   "shadeform": {
    "ok": true,
    "offers": 734,
-   "seconds": 0.3
+   "seconds": 1.3
   },
   "verda": {
    "ok": true,
    "offers": 464,
-   "seconds": 0.9
+   "seconds": 1.5
   },
   "vultr": {
    "ok": true,
    "offers": 12,
-   "seconds": 5.2
+   "seconds": 5.1
   },
   "linode": {
    "ok": true,
    "offers": 13,
-   "seconds": 0.3
+   "seconds": 0.8
   },
   "ovh": {
    "ok": true,
    "offers": 40,
-   "seconds": 1.7
+   "seconds": 5.0
   },
   "scaleway": {
    "ok": true,
    "offers": 36,
-   "seconds": 6.9
+   "seconds": 15.1
   },
   "azure": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "offers": 1188,
+   "seconds": 4.9
   },
   "oracle": {
    "ok": true,
    "offers": 26,
-   "seconds": 0.4
+   "seconds": 0.7
   }
  }
 }

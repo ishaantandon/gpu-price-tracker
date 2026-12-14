@@ -6,7 +6,7 @@ Hourly GPU rental prices and availability from GPU clouds and marketplaces. The 
 
 ## What's in the site
 
-- **All GPU offers.** Every offer the collector found: about 6,400 rows from 21 providers. You can filter by GPU, provider, pricing type, GPU count, maximum price and availability. The rows you've filtered can be downloaded as CSV.
+- **All GPU offers.** Every offer the collector found: about 7,700 rows from 21 providers. You can filter by GPU, provider, pricing type, GPU count, maximum price and availability. The rows you've filtered can be downloaded as CSV.
 - **Cheapest per GPU.** The lowest and median on-demand price for each GPU model.
 - **All 182 providers.** For each provider, how its data can be collected: public API, API with a free key, scraping its website, or no public prices. Also its pricing page, status page and current status.
 - **How this works.** Where each number comes from and what to watch out for.

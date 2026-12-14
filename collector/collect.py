@@ -19,7 +19,18 @@ UA = "Mozilla/5.0 (compatible; GPUPriceAggregator/0.2; +https://github.com)"
 CTX = ssl.create_default_context()
 
 
-def call(url, data=None, timeout=60):
+def call(url, data=None, timeout=60, retries=3):
+    for attempt in range(retries + 1):
+        try:
+            return _call(url, data, timeout)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == retries:
+                raise
+            wait = e.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 60) if wait.isdigit() else 5 * (attempt + 1))
+
+
+def _call(url, data=None, timeout=60):
     h = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip, deflate"}
     body = None
     if data is not None:
@@ -390,6 +401,15 @@ def main():
     sources = {"vast": src_vast, "runpod": src_runpod, "akash": src_akash, "clore": src_clore, "shadeform": src_shadeform,
                "verda": src_verda, "vultr": src_vultr, "linode": src_linode, "ovh": lambda: src_ovh(rate),
                "scaleway": lambda: src_scaleway(rate), "azure": src_azure, "oracle": src_oracle}
+    prev = {}
+    try:  # last run's offers, reused for any source that fails this time
+        old = json.loads((OUT / "offers.json").read_text(encoding="utf-8"))
+        for r in old["rows"]:
+            o = dict(zip(old["columns"], r))
+            prev.setdefault(o["source"], []).append(o)
+        old_meta = json.loads((OUT / "meta.json").read_text(encoding="utf-8"))
+    except Exception:
+        old_meta = {}
     offers, status = [], {}
     for name, fn in sources.items():
         t = time.time()
@@ -399,6 +419,10 @@ def main():
             offers += rows
         except Exception as e:
             status[name] = {"ok": False, "error": f"{type(e).__name__}: {str(e)[:200]}"}
+            if prev.get(name):
+                offers += prev[name]
+                kept_from = (old_meta.get("sources", {}).get(name) or {}).get("data_from") or old_meta.get("generated_at", "?")
+                status[name].update(offers=len(prev[name]), data_from=kept_from)
         print(f"{name:10} {status[name]}")
     for o in offers:
         if o["price_gpu_hr_usd"] is None and o["currency"] == "USD" and o["price_gpu_hr"] is not None:
