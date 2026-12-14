@@ -112,12 +112,18 @@ def src_vast():
 
     def one(job):
         n, g = job
-        try:
-            return q({"gpu_name": {"eq": n}, "num_gpus": g})
-        except Exception:
-            return []
+        for attempt in range(4):  # Vast rate-limits bursts (HTTP 429), so back off and retry
+            try:
+                return q({"gpu_name": {"eq": n}, "num_gpus": g})
+            except urllib.error.HTTPError as e:
+                if e.code != 429:
+                    return []
+            except Exception:
+                pass
+            time.sleep(2 * (attempt + 1))
+        return []
 
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(2) as ex:
         for res in ex.map(one, jobs):
             for o in res:
                 seen[o["id"]] = o
