@@ -388,6 +388,46 @@ def src_oracle():
     return out
 
 
+RUNCRATE_SLUGS = {
+    "B300": "b300", "B200": "b200", "GB300": "gb300", "GB200": "gb200", "GH200": "gh200",
+    "H200": "h200", "H100": "h100", "A100": "a100-80gb", "L40S": "l40s", "L40": "l40",
+    "A40": "a40", "A10": "a10", "V100": "v100", "MI355X": "mi355x", "MI300X": "mi300x",
+    "MI250": "mi250x", "MI210": "mi210", "RTX PRO 6000": "rtx-pro-6000",
+    "RTX 6000 ADA": "rtx-6000-ada", "RTX A6000": "rtx-a6000", "RTX A4000": "rtx-a4000",
+    "RTX 5090": "rtx-5090", "RTX 4090": "rtx-4090", "RTX 4080": "rtx-4080",
+    "RTX 4070 TI": "rtx-4070-ti", "RTX 3090": "rtx-3090",
+}
+
+
+def src_runcrate():
+    j = call("https://www.runcrate.ai/gpus.json")
+    out = []
+    for o in j.get("offers") or []:
+        price_gpu = o.get("price_per_gpu_hour")
+        n = o.get("gpu_count") or 1
+        if not price_gpu:
+            continue
+        raw_gpu = o.get("gpu") or ""
+        fam = family(raw_gpu)
+        vram = o.get("vram_gb")
+        if fam == "A100" and vram == 40:
+            slug = "a100-40gb"
+        elif fam == "H200" and (o.get("form_factor") == "NVL" or "NVL" in raw_gpu.upper()):
+            slug = "h200-nvl"
+        else:
+            slug = RUNCRATE_SLUGS.get(fam)
+        url = f"https://www.runcrate.ai/pricing/gpu/{slug}" if slug else "https://www.runcrate.ai/pricing"
+        ff = o.get("form_factor") or ""
+        ic = o.get("interconnect") or ""
+        note = " / ".join(x for x in (ff, ic) if x)
+        out.append(offer(provider="Runcrate", source="runcrate", gpu=fam, gpu_raw=raw_gpu, variant=ff or variant(raw_gpu),
+                         gpus=n, vram_gb=vram, price_hr=round(price_gpu * n, 4), price_gpu_hr=price_gpu,
+                         pricing=(o.get("pricing") or "on_demand").replace("_", "-"),
+                         region=o.get("region") or "", country=o.get("country_code") or "",
+                         available=True, avail_note=note, url=url))
+    return out
+
+
 def eur_rate():
     try:
         return call("https://api.frankfurter.app/latest?from=EUR&to=USD")["rates"]["USD"]
@@ -399,7 +439,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     rate = eur_rate()
     sources = {"vast": src_vast, "runpod": src_runpod, "akash": src_akash, "clore": src_clore, "shadeform": src_shadeform,
-               "verda": src_verda, "vultr": src_vultr, "linode": src_linode, "ovh": lambda: src_ovh(rate),
+               "runcrate": src_runcrate, "verda": src_verda, "vultr": src_vultr, "linode": src_linode, "ovh": lambda: src_ovh(rate),
                "scaleway": lambda: src_scaleway(rate), "azure": src_azure, "oracle": src_oracle}
     prev = {}
     try:  # last run's offers, reused for any source that fails this time
