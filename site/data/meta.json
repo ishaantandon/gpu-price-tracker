@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-29T15:01:27Z",
- "eur_usd": 1.0677,
- "offers": 7734,
+ "generated_at": "2026-12-30T14:17:43Z",
+ "eur_usd": 1.0662,
+ "offers": 7667,
  "providers_with_offers": 20,
  "sources": {
   "vast": {
    "ok": true,
-   "offers": 2071,
-   "seconds": 140.7
+   "offers": 2033,
+   "seconds": 151.4
   },
   "runpod": {
    "ok": true,
    "offers": 67,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "akash": {
    "ok": true,
    "offers": 25,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "clore": {
    "ok": true,
-   "offers": 3158,
-   "seconds": 0.3
+   "offers": 3129,
+   "seconds": 0.4
   },
   "shadeform": {
    "ok": true,
@@ -32,7 +32,7 @@
   "verda": {
    "ok": true,
    "offers": 464,
-   "seconds": 1.0
+   "seconds": 1.7
   },
   "vultr": {
    "ok": true,
@@ -42,27 +42,27 @@
   "linode": {
    "ok": true,
    "offers": 13,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   "ovh": {
    "ok": true,
    "offers": 40,
-   "seconds": 1.6
+   "seconds": 1.9
   },
   "scaleway": {
    "ok": true,
    "offers": 37,
-   "seconds": 5.5
+   "seconds": 7.5
   },
   "azure": {
    "ok": true,
    "offers": 1188,
-   "seconds": 75.7
+   "seconds": 6.7
   },
   "oracle": {
    "ok": true,
    "offers": 26,
-   "seconds": 0.3
+   "seconds": 0.6
   }
  }
 }
